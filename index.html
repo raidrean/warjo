@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>PesanWarjo</title>
+    <meta name="description" content="PesanWarjo untuk memesan makanan, minuman, bawa pulang, pembayaran, dan melacak pesanan." />
+    <meta name="theme-color" content="#2a1a10" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="icon" href="img/icon-192.png" />
+    <link rel="apple-touch-icon" href="img/icon-192.png" />
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-view">Langsung ke konten</a>
+    <div class="app-shell">
+      <header class="top-header">
+        <div class="brand-wrap">
+          <button class="brand-btn" data-view="home" aria-label="Beranda PesanWarjo">
+            <img class="brand-logo" src="img/logo-warjo.png" alt="WARJO" width="150" height="58" />
+          </button>
+        </div>
+
+        <nav class="primary-nav" aria-label="Navigasi utama">
+          <button class="nav-link active" data-nav data-view="home">Beranda</button>
+          <button class="nav-link" data-nav data-view="menu">Menu</button>
+          <button class="nav-link" data-nav data-view="promo">Promo</button>
+          <button class="nav-link" data-nav data-view="orders">Pesanan <span class="orders-badge nav-badge hidden">0</span></button>
+          <button class="nav-link" data-nav data-view="account">Akun</button>
+        </nav>
+
+        <div class="header-tools">
+          <label class="header-search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="header-search" type="search" placeholder="Cari makanan atau minuman..." aria-label="Cari makanan atau minuman" />
+          </label>
+          <button id="table-indicator" class="table-indicator hidden" aria-live="polite"></button>
+          <button class="cart-trigger" data-view="cart" aria-label="Lihat keranjang">
+            <span class="cart-icon" aria-hidden="true">🛒</span>
+            <span class="cart-count-badge hidden">0</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="main-view" tabindex="-1" aria-live="polite"></main>
+      <footer id="site-footer" class="site-footer"></footer>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Navigasi utama (seluler)">
+      <button data-nav data-view="home"><span aria-hidden="true">🏠</span>Beranda</button>
+      <button data-nav data-view="menu"><span aria-hidden="true">📋</span>Menu</button>
+      <button data-nav data-view="promo"><span aria-hidden="true">🔥</span>Promo</button>
+      <button data-nav data-view="orders"><span aria-hidden="true">🧾</span>Pesanan<span class="orders-badge nav-badge hidden">0</span></button>
+      <button data-nav data-view="account"><span aria-hidden="true">👤</span>Akun</button>
+    </nav>
+
+    <div id="modal-root"></div>
+    <div id="toast-container" aria-live="polite"></div>
+
+    <script src="js/config.js"></script>
+    <script src="js/shared.js"></script>
+    <script src="js/content.js"></script>
+    <script src="js/menu-seed.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

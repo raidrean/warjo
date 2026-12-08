@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Admin Warjo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" href="img/icon-192.png" />
+<link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form id="login-form" class="login-box" novalidate></form>
+</div>
+
+<div id="app" class="hidden">
+  <header class="bar">
+    <img id="bar-logo" src="img/logo-warjo.png" alt="WARJO" width="99" height="38" />
+    <!-- tab diisi admin.js sesuai peran (Pemilik / Kasir / Dapur) -->
+    <nav id="tabs" aria-label="Menu admin"></nav>
+    <span id="mode-pill" class="mode-pill"></span>
+    <button id="me-btn" class="btn ghost" title="Akun saya"></button>
+    <button id="sound" class="btn ghost" aria-pressed="false">🔕 Bunyi mati</button>
+    <a class="btn ghost" href="index.html" target="_blank" rel="noopener">Lihat katalog</a>
+    <button id="logout" class="btn ghost">Keluar</button>
+  </header>
+  <main id="view" tabindex="-1"></main>
+</div>
+
+<div id="modal"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="chart-tip" class="chart-tip" role="tooltip" hidden></div>
+
+<script src="js/config.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/menu-seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-erp.js"></script>
+</body>
+</html>
